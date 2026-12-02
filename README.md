@@ -13,7 +13,7 @@ Except programming and tech, I like to research about various financial instrume
 # OSS Projects
 
 - [TokiTab](https://github.com/aayusharyan/tokitab) - WIP - New Tab page [ 3⭐]
-- [Lab Map](https://github.com/aayusharyan/lab-map) - WIP - An interactive canvas-based visualizer for datacenter and lab infrastructure. [ 2⭐]
+- [Lab Map](https://github.com/aayusharyan/lab-map) - WIP - An interactive canvas-based visualizer for datacenter and lab infrastructure. [ 3⭐]
 - [CUPS MCP Server](https://github.com/aayusharyan/cups-mcp-server) - WIP - CUPS MCP Server. [ 1⭐]
 - [Last Page Collection](https://github.com/aayusharyan/last-page-collection) - Collection of Interesting Last Pages. [ 57⭐]
 - [Knell](https://github.com/aayusharyan/knell) - WIP - The sound a bell makes. [ 1⭐]
