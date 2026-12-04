@@ -27,7 +27,7 @@ Except programming and tech, I like to research about various financial instrume
 - [Contactly](https://github.com/aayusharyan/contactly) - WIP - Syncs Google and iCloud contacts with PBX database for caller ID name lookup. [ 3⭐]
 - [PXE Pilot](https://github.com/aayusharyan/pxe-pilot) - Steer your homelab's PXE boot. [ 3⭐]
 - [Public Keys](https://github.com/aayusharyan/public-keys) - My SSH public keys. [ 1⭐]
-- [Warden](https://github.com/aayusharyan/warden) - WIP - Another Website blocker. [ 1⭐]
+- [Warden](https://github.com/aayusharyan/warden) - WIP - Another Website blocker. [ 2⭐]
 - [Looop Price Warehouse](https://github.com/aayusharyan/looop-price-warehouse) - Warehouse collector for Looop Denki electricity price data. [ 3⭐]
 
 ---
